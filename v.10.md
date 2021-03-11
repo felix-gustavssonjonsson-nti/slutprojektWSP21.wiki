@@ -1,0 +1,3 @@
+Lagt in bas med grid och flex till start sidan, och testat lite med att få in ett form för publish sidan. Har fastnat lite för mycket med css'n fastän det inte är särskilt viktigt. Till nästa gång ska jag fokusera med att lägga till basen innan jag börjar leka med css. 
+
+Har lite problem med att footern i layouten hamnar ovanför allt annat. När jag lägger ==yield över footern crashar sidan och jag vet ej hur man ska fixa det just nu. 
