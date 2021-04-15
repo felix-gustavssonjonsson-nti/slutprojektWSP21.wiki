@@ -1,0 +1,1 @@
+Fast med att få klart en religions uppgift och inte hunnit koda något.
