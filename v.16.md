@@ -1,0 +1,4 @@
+Fått ihop en funktionell inlog/registration/crud och halv fungerande admin roller, admin rollerna kan ge och ta ifrån admin från alla användarna. 
+Admin konton kan se en egen sida som inte vanliga användare kan se. Det uppstod problem med att ge rätt user admin priveledges, men med lite tur tillsammans med lite support fick jag ihop ett spaghetti monster till funktion som knappt fungerar. Men den gör vad jag vill oavsett hur oeffektiv den än ser ut.
+
+Just nu kvarstår endast många till många funktionen som jag ska implementera med ett tag system där admin lägger till tags i en tabell som sen kan läggas till i artiklarna. Hur svårt eller hur lång tid detta kommer ta vet jag ej. Men jag hoppas att den blir klar någongång innan söndag.  
